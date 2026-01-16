@@ -86,6 +86,9 @@ function parent(){
     return child
 }
 
+function div(){
+    
+}
 
 
 let fun = parent()
